@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casa Sabor - Modern Mexican Cuisine</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:wght@400;700&family=Work+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Restaurant_2.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">CASA SABOR</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#delivery">Delivery</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#hours">Hours & Location</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <img src="tacos.jpg" alt="Gourmet Mexican Tacos" class="hero-bg">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>CASA SABOR</h1>
+            <p class="tagline">Modern Mexican Cuisine with Traditional Soul</p>
+            <a href="#menu" class="cta-button">Explore Our Menu</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-content">
+            <div class="about-text">
+                <h2 class="section-title">Our Story</h2>
+                <h3>Where Tradition Meets Innovation</h3>
+                <p>At Casa Sabor, we honor the rich culinary traditions of Mexico while embracing modern techniques and presentation. Each dish is a carefully crafted work of art, blending ancestral recipes with contemporary flair.</p>
+                <p>Our chef brings decades of experience from renowned kitchens across Mexico and beyond, infusing every plate with passion, creativity, and respect for authentic flavors. From our hand-pressed tortillas to our house-made salsas, we use only the finest ingredients.</p>
+                <p>Step into our warm, inviting space where rustic charm meets modern elegance. Whether you're joining us for an intimate dinner or celebrating with friends, Casa Sabor offers an unforgettable dining experience.</p>
+            </div>
+            <div class="about-image">
+                <img src="seating.jpg" alt="Casa Sabor Restaurant Interior">
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Catalog / Menu Section -->
+    <section class="menu" id="menu">
+        <h2 class="section-title">Our Menu</h2>
+        <p class="section-subtitle">Browse our culinary creations • Call to order: <a href="tel:+16025551234" class="inline-phone">(602) 555-1234</a></p>
+        
+        <!-- Menu Categories -->
+        <div class="menu-categories">
+            <button class="category-btn active" data-category="all">All Items</button>
+            <button class="category-btn" data-category="tacos">Tacos & Street Food</button>
+            <button class="category-btn" data-category="entrees">Signature Entrees</button>
+            <button class="category-btn" data-category="appetizers">Starters</button>
+            <button class="category-btn" data-category="drinks">Beverages</button>
+        </div>
+
+        <div class="menu-grid">
+            <!-- Tacos & Street Food -->
+            <div class="menu-item" data-category="tacos">
+                <div class="menu-item-image">
+                    <img src="tacos.jpg" alt="Charred Vegetable Tacos">
+                </div>
+                <div class="menu-item-content">
+                    <div class="menu-header">
+                        <h3>Rajas Tacos</h3>
+                        <span class="price">$16.99</span>
+                    </div>
+                    <p>Charred poblano peppers, roasted corn, caramelized onions, and queso fresco on handmade corn tortillas. Finished with chipotle crema and fresh cilantro.</p>
+                    <span class="category-tag">Tacos & Street Food</span>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="tacos">
+                <div class="menu-item-image">
+                    <img src="tostada.jpg" alt="Chicken Tostada">
+                </div>
+                <div class="menu-item-content">
+                    <div class="menu-header">
+                        <h3>Grilled Chicken Tostada</h3>
+                        <span class="price">$15.99</span>
+                    </div>
+                    <p>Citrus-marinated grilled chicken breast on a crispy tostada shell with mixed greens, pickled vegetables, queso fresco, and chipotle-lime vinaigrette.</p>
+                    <span class="category-tag">Tacos & Street Food</span>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="tacos">
+                <div class="menu-item-image">
+                    <img src="chips_bowl.jpg" alt="Street Bowl">
+                </div>
+                <div class="menu-item-content">
+                    <div class="menu-header">
+                        <h3>Casa Sabor Bowl</h3>
+                        <span class="price">$17.99</span>
+                    </div>
+                    <p>Build-your-own bowl with cilantro-lime rice, black beans, grilled vegetables, house-made guacamole, pickled radishes, and crispy tortilla strips.</p>
+                    <span class="category-tag">Tacos & Street Food</span>
+                </div>
+            </div>
+
+            <!-- Signature Entrees -->
+            <div class="menu-item" data-category="entrees">
+                <div class="menu-item-image">
+                    <img src="meat.jpg" alt="Grilled Ribeye">
+                </div>
+                <div class="menu-item-content">
+                    <div class="menu-header">
+                        <h3>Carne Asada Premium</h3>
+                        <span class="price">$32.99</span>
+                    </div>
+                    <p>12oz grilled ribeye steak marinated in chili-lime blend, served with sautéed peppers and onions, cilantro rice, and house-made chimichurri.</p>
+                    <span class="category-tag">Signature Entrees</span>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="entrees">
+                <div class="menu-item-image">
+                    <img src="chips.jpg" alt="Chile Relleno">
+                </div>
+                <div class="menu-item-content">
+                    <div class="menu-header">
+                        <h3>Chile Relleno Elegante</h3>
+                        <span class="price">$22.99</span>
+                    </div>
+                    <p>Roasted poblano pepper stuffed with Mexican cheese blend, served on a bed of cilantro-lime rice with roasted tomato sauce and crispy tortilla strips.</p>
+                    <span class="category-tag">Signature Entrees</span>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="entrees">
+                <div class="menu-item-image">
+                    <img src="chips_dip.jpg" alt="Rice Bowl Special">
+                </div>
+                <div class="menu-item-content">
+                    <div class="menu-header">
+                        <h3>Arroz con Pollo Moderno</h3>
+                        <span class="price">$19.99</span>
+                    </div>
+                    <p>Saffron-infused rice with grilled chicken, topped with house-made salsa verde, crispy tortilla strips, Mexican crema, and fresh cilantro.</p>
+                    <span class="category-tag">Signature Entrees</span>
+                </div>
+            </div>
+
+            <!-- Starters -->
+            <div class="menu-item" data-category="appetizers">
+                <div class="menu-item-image">
+                    <img src="toppings.jpg" alt="Tableside Guacamole">
+                </div>
+                <div class="menu-item-content">
+                    <div class="menu-header">
+                        <h3>Guacamole en Molcajete</h3>
+                        <span class="price">$14.99</span>
+                    </div>
+                    <p>Fresh avocados prepared tableside in a traditional volcanic stone molcajete with lime, cilantro, jalapeño, and tomato. Served with house-made tortilla chips.</p>
+                    <span class="category-tag">Starters</span>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="appetizers">
+                <div class="menu-item-image">
+                    <img src="chips_dip.jpg" alt="Chips and Dips">
+                </div>
+                <div class="menu-item-content">
+                    <div class="menu-header">
+                        <h3>Trio de Salsas</h3>
+                        <span class="price">$11.99</span>
+                    </div>
+                    <p>House-made tortilla chips served with three signature salsas: salsa verde, salsa roja, and roasted habanero. Perfect for sharing.</p>
+                    <span class="category-tag">Starters</span>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="appetizers">
+                <div class="menu-item-image">
+                    <img src="chips_bowl.jpg" alt="Queso Fundido">
+                </div>
+                <div class="menu-item-content">
+                    <div class="menu-header">
+                        <h3>Queso Fundido al Tequila</h3>
+                        <span class="price">$13.99</span>
+                    </div>
+                    <p>Melted Oaxaca and Chihuahua cheese with roasted poblanos, chorizo, and a splash of añejo tequila. Served bubbling hot with warm flour tortillas.</p>
+                    <span class="category-tag">Starters</span>
+                </div>
+            </div>
+
+            <!-- Beverages -->
+            <div class="menu-item" data-category="drinks">
+                <div class="menu-item-image">
+                    <img src="tacos.jpg" alt="Margarita">
+                </div>
+                <div class="menu-item-content">
+                    <div class="menu-header">
+                        <h3>Casa Sabor Margarita</h3>
+                        <span class="price">$12.99</span>
+                    </div>
+                    <p>Premium reposado tequila, fresh-squeezed lime juice, agave nectar, and Grand Marnier. Served on the rocks with hand-cut salt rim.</p>
+                    <span class="category-tag">Beverages</span>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="drinks">
+                <div class="menu-item-image">
+                    <img src="toppings.jpg" alt="Agua Fresca">
+                </div>
+                <div class="menu-item-content">
+                    <div class="menu-header">
+                        <h3>Aguas Frescas</h3>
+                        <span class="price">$4.99</span>
+                    </div>
+                    <p>Refreshing house-made fruit waters. Daily flavors include hibiscus (jamaica), horchata, tamarind, and seasonal fresh fruit.</p>
+                    <span class="category-tag">Beverages</span>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="drinks">
+                <div class="menu-item-image">
+                    <img src="seating.jpg" alt="Mezcal Cocktail">
+                </div>
+                <div class="menu-item-content">
+                    <div class="menu-header">
+                        <h3>Oaxaca Old Fashioned</h3>
+                        <span class="price">$14.99</span>
+                    </div>
+                    <p>Artisan mezcal, reposado tequila, agave nectar, and Angostura bitters. Garnished with flamed orange peel. Smoky and sophisticated.</p>
+                    <span class="category-tag">Beverages</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="order-cta">
+            <p>Ready to order? Give us a call or visit our contact form!</p>
+            <a href="#contact" class="cta-button">Place Your Order</a>
+        </div>
+    </section>
+
+    <!-- Delivery Area Section -->
+    <section class="delivery" id="delivery">
+        <h2 class="section-title">Delivery Service</h2>
+        <p class="section-subtitle">Gourmet Mexican cuisine delivered to your door</p>
+        
+        <div class="delivery-content">
+            <div class="delivery-info">
+                <div class="delivery-card">
+                    <div class="delivery-icon">🚗</div>
+                    <h3>Delivery Zones</h3>
+                    <p>We deliver to the following Phoenix areas:</p>
+                    <ul class="delivery-zones">
+                        <li>Downtown Phoenix</li>
+                        <li>Midtown / Central Phoenix</li>
+                        <li>Arcadia</li>
+                        <li>Biltmore</li>
+                        <li>Old Town Scottsdale</li>
+                        <li>Paradise Valley</li>
+                        <li>Tempe (North of University)</li>
+                    </ul>
+                    <p class="delivery-note">Not sure if we deliver to you? <a href="#contact">Contact us</a> to check!</p>
+                </div>
+
+                <div class="delivery-card">
+                    <div class="delivery-icon">⏰</div>
+                    <h3>Delivery Hours</h3>
+                    <div class="delivery-schedule">
+                        <p><strong>Monday - Thursday</strong><br>5:00 PM - 9:30 PM</p>
+                        <p><strong>Friday - Saturday</strong><br>5:00 PM - 10:30 PM</p>
+                        <p><strong>Sunday</strong><br>4:00 PM - 8:30 PM</p>
+                    </div>
+                    <p class="delivery-note">Last orders accepted 30 minutes before closing</p>
+                </div>
+
+                <div class="delivery-card">
+                    <div class="delivery-icon">💵</div>
+                    <h3>Delivery Fees</h3>
+                    <div class="fee-structure">
+                        <div class="fee-item">
+                            <span class="fee-range">Orders under $40</span>
+                            <span class="fee-amount">$6.99</span>
+                        </div>
+                        <div class="fee-item">
+                            <span class="fee-range">Orders $40 - $75</span>
+                            <span class="fee-amount">$3.99</span>
+                        </div>
+                        <div class="fee-item highlight">
+                            <span class="fee-range">Orders over $75</span>
+                            <span class="fee-amount">FREE! 🎉</span>
+                        </div>
+                    </div>
+                    <p class="delivery-note">Estimated delivery time: 45-60 minutes</p>
+                </div>
+            </div>
+
+            <div class="delivery-cta-box">
+                <h3>Ready to Order for Delivery?</h3>
+                <p>Call us or fill out our contact form with your order details and delivery address. We'll confirm your order and get your gourmet meal on its way!</p>
+                <div class="cta-buttons">
+                    <a href="tel:+16025551234" class="cta-button">Call Now</a>
+                    <a href="#contact" class="cta-button secondary">Contact Form</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery Section -->
+    <section class="gallery" id="gallery">
+        <h2 class="section-title">Our Creations</h2>
+        <p class="section-subtitle">A visual journey through our culinary artistry</p>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="tacos.jpg" alt="Charred Vegetable Tacos">
+                <div class="gallery-overlay">
+                    <h3>Signature Tacos</h3>
+                    <p>Handmade tortillas with artisan fillings</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="meat.jpg" alt="Grilled Ribeye Steak">
+                <div class="gallery-overlay">
+                    <h3>Prime Cuts</h3>
+                    <p>Perfectly grilled to your preference</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="tostada.jpg" alt="Chicken Tostada Salad">
+                <div class="gallery-overlay">
+                    <h3>Fresh Tostadas</h3>
+                    <p>Crispy shells with vibrant ingredients</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="chips.jpg" alt="Stuffed Poblano Pepper">
+                <div class="gallery-overlay">
+                    <h3>Chile Relleno</h3>
+                    <p>Roasted poblano perfection</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="toppings.jpg" alt="Fresh Guacamole Preparation">
+                <div class="gallery-overlay">
+                    <h3>Tableside Guacamole</h3>
+                    <p>Made fresh to order</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="chips_dip.jpg" alt="Rice Bowl with Chips">
+                <div class="gallery-overlay">
+                    <h3>Signature Bowls</h3>
+                    <p>Hearty and satisfying</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="chips_bowl.jpg" alt="Artisan Chip Bowl">
+                <div class="gallery-overlay">
+                    <h3>House-Made Chips</h3>
+                    <p>Fresh and crispy every time</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="seating.jpg" alt="Restaurant Ambiance">
+                <div class="gallery-overlay">
+                    <h3>Warm Atmosphere</h3>
+                    <p>Comfortable and inviting</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <h2 class="section-title">What Our Guests Say</h2>
+        <p class="section-subtitle">Real reviews from real people</p>
+        
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="stars">
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                </div>
+                <p class="testimonial-text">"Casa Sabor is hands down the best Mexican restaurant in Phoenix. The presentation is stunning and the flavors are authentic yet elevated. The carne asada is perfectly cooked and the tableside guacamole is a must-try!"</p>
+                <div class="testimonial-author">
+                    <strong>Jennifer Martinez</strong>
+                    <span>Food Blogger, Phoenix Eats</span>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="stars">
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                </div>
+                <p class="testimonial-text">"The ambiance is perfect for date night - warm, intimate, and sophisticated. Every dish we tried was exceptional. The chile relleno was the best I've ever had, and the cocktails are creative and perfectly balanced."</p>
+                <div class="testimonial-author">
+                    <strong>David Chen</strong>
+                    <span>Regular Guest</span>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="stars">
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                </div>
+                <p class="testimonial-text">"As someone who grew up in Mexico City, I'm very picky about Mexican food. Casa Sabor gets it right - traditional flavors with modern presentation. The chef clearly knows what they're doing. This is the real deal!"</p>
+                <div class="testimonial-author">
+                    <strong>Carlos Hernandez</strong>
+                    <span>Mexico City Native</span>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="stars">
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                </div>
+                <p class="testimonial-text">"We order delivery from Casa Sabor at least twice a month. The food arrives hot, beautifully packaged, and tastes just as good as dining in. Their delivery service is top-notch and the portions are generous!"</p>
+                <div class="testimonial-author">
+                    <strong>Amanda Wilson</strong>
+                    <span>Delivery Customer</span>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="stars">
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                </div>
+                <p class="testimonial-text">"Celebrated our anniversary here and it was magical. The service was impeccable, the food was extraordinary, and the atmosphere was romantic. The Oaxaca Old Fashioned is now my favorite cocktail. Can't wait to come back!"</p>
+                <div class="testimonial-author">
+                    <strong>Rachel Thompson</strong>
+                    <span>Special Occasion Diner</span>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="stars">
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                </div>
+                <p class="testimonial-text">"The attention to detail is incredible - from the hand-pressed tortillas to the beautifully plated dishes. This isn't your typical Mexican restaurant. It's fine dining with soul. Worth every penny!"</p>
+                <div class="testimonial-author">
+                    <strong>Michael Rodriguez</strong>
+                    <span>Yelp Elite Reviewer</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hours & Location Section -->
+    <section class="hours-location" id="hours">
+        <h2 class="section-title">Visit Us</h2>
+        <p class="section-subtitle">We look forward to serving you</p>
+        
+        <div class="info-grid">
+            <div class="info-card">
+                <div class="icon">📍</div>
+                <h3>Address</h3>
+                <p>456 Culinary Boulevard<br>
+                Downtown District<br>
+                Phoenix, AZ 85001</p>
+                <a href="https://maps.google.com/?q=456+Culinary+Boulevard+Phoenix+AZ+85001" target="_blank" class="directions-link">Get Directions</a>
+            </div>
+            
+            <div class="info-card">
+                <div class="icon">🕒</div>
+                <h3>Hours</h3>
+                <p>
+                    <strong>Monday - Thursday</strong><br>
+                    5:00 PM - 10:00 PM<br><br>
+                    <strong>Friday - Saturday</strong><br>
+                    5:00 PM - 11:00 PM<br><br>
+                    <strong>Sunday</strong><br>
+                    4:00 PM - 9:00 PM
+                </p>
+            </div>
+            
+            <div class="info-card">
+                <div class="icon">📞</div>
+                <h3>Contact</h3>
+                <p>
+                    <strong>Phone:</strong><br>
+                    <a href="tel:+16025551234" class="phone-link">(602) 555-1234</a><br><br>
+                    <strong>Email:</strong><br>
+                    <a href="mailto:reservations@casasabor.com" class="email-link">reservations@casasabor.com</a>
+                </p>
+            </div>
+        </div>
+
+        <!-- Google Maps Embed -->
+        <div class="map-container">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3329.8!2d-112.074!3d33.448!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzPCsDI2JzUyLjgiTiAxMTLCsDA0JzI2LjQiVw!5e0!3m2!1sen!2sus!4v1234567890" 
+                width="100%" 
+                height="450" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Casa Sabor Location">
+            </iframe>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="contact" id="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-subtitle">Reservations, orders, or inquiries</p>
+        
+        <div class="contact-container">
+            <form class="contact-form" id="contactForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone *</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message / Order Details *</label>
+                    <textarea id="message" name="message" rows="6" required placeholder="Tell us about your reservation, order, or inquiry..."></textarea>
+                </div>
+                
+                <button type="submit" class="submit-button">Send Message</button>
+                
+                <div class="form-message" id="formMessage"></div>
+            </form>
+            
+            <div class="contact-info">
+                <h3>Connect With Us</h3>
+                <p>Ready to place an order? Making a reservation? Have questions about our menu or delivery service? We're here to help!</p>
+                
+                <div class="contact-methods">
+                    <h4>Direct Contact</h4>
+                    <p><strong>Call:</strong> <a href="tel:+16025551234">(602) 555-1234</a></p>
+                    <p><strong>Email:</strong> <a href="mailto:reservations@casasabor.com">reservations@casasabor.com</a></p>
+                </div>
+                
+                <div class="social-media">
+                    <h4>Follow Our Journey</h4>
+                    <div class="social-links">
+                        <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+                            <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+                            <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                        <a href="https://twitter.com" target="_blank" aria-label="Twitter">
+                            <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                            </svg>
+                        </a>
+                        <a href="https://yelp.com" target="_blank" aria-label="Yelp">
+                            <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M21.111 18.226c-.141.969-2.119 3.483-3.029 3.847-.311.124-.611.094-.85-.09-.154-.12-2.314-2.311-2.314-2.311l-.234-.223c-.365-.347-.204-.867.375-1.304 1.119-.845 3.26-2.451 3.291-2.479.552-.494 1.067-.598 1.495-.375.683.357 1.356 2.048 1.266 2.935zm-3.681-14.63c.799.417 1.136 1.533.745 2.545l-1.551 4.075c-.247.645-.766.936-1.337.667-.869-.412-3.356-1.615-3.356-1.615-.035-.013-.068-.028-.102-.043-.612-.274-.624-1.006.012-1.629 1.086-.988 3.156-2.871 3.156-2.871.603-.556 1.269-.733 1.847-.635.247.042.436.165.586.506zm-7.009 9.142c.012-.052.027-.104.038-.156.055-.273.111-.547.158-.824.099-.574.058-1.06-.428-1.36-.745-.458-3.49-2.126-3.49-2.126l-.202-.121c-.628-.376-1.33-.186-1.668.51-.614.952-1.505 3.77-1.277 4.597.061.221.18.403.357.533.624.429 3.595 1.665 4.77 1.894.583.089 1.047-.174 1.275-.664.167-.358.394-1.644.467-2.283zm-1.209-5.281c.624-.03 3.48-.231 3.692-.648.07-.14.107-.293.111-.449.024-.88-.266-1.654-.829-1.898-.438-.19-.964-.146-1.485.048l-3.963 1.488c-.641.24-.933.723-.739 1.294.298.878 1.467 2.664 1.467 2.664l.122.189c.381.592 1.027.708 1.662.349.959-.546 3.033-1.721 3.033-1.721.583-.325.842-.842.644-1.411-.286-.813-1.675-2.066-2.544-2.293-.59-.155-1.134-.027-1.582.468-.324.357-1.041 1.548-1.041 1.548s.366.385 1.452.372z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Casa Sabor</h4>
+                <p>Modern Mexican cuisine crafted with passion and tradition</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <p><a href="#about">About Us</a></p>
+                <p><a href="#menu">Menu</a></p>
+                <p><a href="#delivery">Delivery</a></p>
+                <p><a href="#gallery">Gallery</a></p>
+                <p><a href="#testimonials">Reviews</a></p>
+                <p><a href="#contact">Contact</a></p>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <p><a href="tel:+16025551234">(602) 555-1234</a></p>
+                <p><a href="mailto:reservations@casasabor.com">reservations@casasabor.com</a></p>
+                <p>456 Culinary Boulevard<br>Phoenix, AZ 85001</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Casa Sabor. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="Restaurant_2.js"></script>
+</body>
+</html>
